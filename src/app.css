@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@source inline("{row-start,row-end,col-start,col-end}-{1,2,3,4,5,6,7,8,9,10}");
+
+@theme {
+    /*Theme*/
+    --color-primary: #21344d;
+    --color-secondary: #e3eaf2;
+    --color-accent: #D8A25E;
+    --color-light: #fbfbfe;
+    --color-dark: #050315;
+
+    /*Font*/
+    --font-display: "Montserrat", "sans-serif";
+
+    /*Images*/
+    --background-image-landing: url("./lib/Img/home.jpg");
+    --background-image-appear: url("./lib/Img/menu_appear.gif");
+    --background-image-disappear: url("./lib/Img/menu_disappear.gif");
+}
+
+@layer components {
+    .custom-label {
+        color: var(--color-light);
+    }
+
+    .custom-input {
+        color: var(--color-light);
+        background: var(--color-light);
+        outline: none;
+    }
+}
